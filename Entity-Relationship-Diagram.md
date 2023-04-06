@@ -21,7 +21,13 @@ erDiagram
     date created
   }
 
+  COLLECTION {
+    string title
+  }
+
     IMAGE }|--o{ TAG : contains
     TAG_CATEGORY }o--o{ TAG : has
     ALBUM }o--o{ IMAGE : contains
+    ALBUM }o--o{ TAG : has
+    COLLECTION }o--|{ TAG : has
 ```
