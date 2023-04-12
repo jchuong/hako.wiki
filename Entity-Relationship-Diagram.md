@@ -14,6 +14,7 @@ erDiagram
 
   TAG_CATEGORY {
     string name
+    string color
   }
 
   ALBUM {
