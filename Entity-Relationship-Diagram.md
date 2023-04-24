@@ -10,11 +10,15 @@ erDiagram
   TAG {
     number id
     string name
+    created_at date
+    updated_at date
   }
 
   TAG_CATEGORY {
     string name
     string color
+    created_at date
+    updated_at date
   }
 
   ALBUM {
